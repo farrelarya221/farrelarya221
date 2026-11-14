@@ -17,11 +17,11 @@
   <a href="mailto:faryaanidnya@gmail.com">
     <img src="https://img.shields.io/badge/Email-faryaanidnya%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
   </a>
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN_USERNAME" target="_blank">
+  <a href="https://www.linkedin.com/in/muhammad-farrel-arya-anindya-646329294" target="_blank">
     <img src="https://img.shields.io/badge/LinkedIn-Farrel%20Arya-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
-  <a href="https://instagram.com/YOUR_INSTAGRAM_USERNAME" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-@username-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  <a href="https://instagram.com/farrel_arya04" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-@farrel__arya04-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
 </div>
 
@@ -142,12 +142,12 @@ motto: "Designing with empathy, engineering with precision."
     <img src="https://img.shields.io/badge/Kirim%20Email-faryaanidnya%40gmail.com-EA4335?style=flat-square&logo=gmail&logoColor=white" alt="Email" />
   </a>
   &nbsp;
-  <a href="https://linkedin.com/in/YOUR_LINKEDIN_USERNAME" target="_blank">
+  <a href="https://www.linkedin.com/in/muhammad-farrel-arya-anindya-646329294" target="_blank">
     <img src="https://img.shields.io/badge/Terhubung%20di-LinkedIn-0077B5?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn" />
   </a>
   &nbsp;
-  <a href="https://instagram.com/YOUR_INSTAGRAM_USERNAME" target="_blank">
-    <img src="https://img.shields.io/badge/Follow-Instagram-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" />
+  <a href="https://instagram.com/farrel_arya04" target="_blank">
+    <img src="https://img.shields.io/badge/Follow-@farrel__arya04-E4405F?style=flat-square&logo=instagram&logoColor=white" alt="Instagram" />
   </a>
 </div>
 
