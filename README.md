@@ -45,10 +45,11 @@ motto: "Designing with empathy, engineering with precision."
 ```
 
 - 🎨 **UI/UX Design:** Fokus merancang user experience yang intuitif, clean, serta modern design system yang scalable.
-- 💻 **Frontend & Mobile:** Membangun antarmuka responsif dan dinamis menggunakan HTML, CSS, JavaScript/TypeScript, dan Flutter/Dart.
-- ⚙️ **Backend & Database:** Merancang RESTful APIs yang tangguh, modular, dan efisien menggunakan PHP, Golang, Python, dan basis data MySQL.
-- 💬 **Tanya saya tentang:** Frontend, Backend, UI/UX, Flutter, Golang, PHP, Python, C++, dan Database Design.
-- ⚡ **Fun Fact:** Selalu menyeimbangkan antara estetika tampilan (UI) dan performa kode di balik layar (Logic & Architecture)!
+- 💻 **Frontend & Mobile:** Membangun antarmuka responsif dan dinamis dengan HTML, CSS, JavaScript, serta Flutter & Dart.
+- ⚙️ **Backend & Database:** Mengembangkan RESTful API yang tangguh dan modular menggunakan PHP, Golang, Python, dan database MySQL.
+- 🚀 **Portofolio Aktif:** Terlibat dalam pengembangan aplikasi mobile *TrashQuest*, sistem monitoring bengkel *Rizky Motor*, dan sistem informasi rumah sakit *RBPL SIMRS*.
+- 💬 **Tanya saya tentang:** Frontend, Backend, UI/UX, Flutter, Golang, PHP, Python, C++, dan Database Architecture.
+- ⚡ **Fun Fact:** Selalu menyeimbangkan estetika tampilan (UI) dengan performa kode di balik layar (Logic & Architecture)!
 
 <br/>
 
@@ -99,12 +100,11 @@ motto: "Designing with empathy, engineering with precision."
 
 ### 🚀 Proyek Unggulan
 
-| Proyek | Deskripsi | Kategori & Stack | Link |
+| Proyek | Deskripsi | Kategori & Stack | Tautan Repositori |
 | :--- | :--- | :--- | :---: |
-| 🎨 **UI/UX Design System & Prototype** | Desain antarmuka mobile/web modern yang user-centric dengan prototipe interaktif. | `UI/UX` `Figma` `Design System` | [View Project ↗](https://github.com/farrelarya221) |
-| 📱 **Cross-Platform Mobile App** | Aplikasi mobile responsif berkinerja tinggi dengan pengalaman pengguna yang mulus. | `Mobile` `Flutter` `Dart` `Firebase` | [Repository ↗](https://github.com/farrelarya221) |
-| ⚡ **Robust Backend Service / REST API** | Layanan backend scalable dengan autentikasi aman dan query database optimal. | `Backend` `Golang` `PHP / Laravel` `MySQL` | [Repository ↗](https://github.com/farrelarya221) |
-| 🌐 **Full-Stack Web Platform** | Website interaktif dengan perpaduan desain modern dan sistem manajemen data terintegrasi. | `Full-Stack` `HTML/CSS` `JS` `Tailwind` | [Repository ↗](https://github.com/farrelarya221) |
+| 🗑️ **TrashQuest Mobile** | Aplikasi mobile pengelolaan dan pemantauan sampah berbasis gamifikasi/misi interaktif untuk meningkatkan kepedulian lingkungan. | `Mobile App` `Flutter` `Dart` `UI/UX` | [**Lihat Kode ↗**](https://github.com/farrelarya221/Trashquest_mobile) |
+| 🏍️ **Rizky Motor** | Sistem web monitoring operasional bengkel motor terintegrasi untuk pencatatan servis, inventaris, dan alur kerja harian. | `Web System` `Monitoring` `MySQL` `PHP` | [**Lihat Kode ↗**](https://github.com/farrelarya221/rizky_motor) |
+| 🏥 **RBPL SIMRS** | Proyek kolaboratif Sistem Informasi Manajemen Rumah Sakit berbasis web untuk mengelola administrasi medis dan pelayanan rumah sakit. | `Full-Stack Web` `Team Project` `Database` | [**Lihat Kode ↗**](https://github.com/rbpl-simrs/rbpl-simrs) |
 
 <br/>
 
