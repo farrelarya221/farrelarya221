@@ -2,7 +2,7 @@
 <!-- BANNER & HEADER SECTION                                -->
 <!-- ======================================================== -->
 <div align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=24,12,0&height=230&section=header&text=Halo,%20Saya%20Farrel%20Arya%20👋&fontSize=38&fontAlignY=36&animation=fadeIn&desc=Muhammad%20Farrel%20Arya%20Anindya&descAlignY=56&descAlign=50&descSize=18" width="100%" alt="Header Banner" />
+  <img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=24,12,0&height=230&section=header&text=Halo,%20Saya%20Muhammad%20%Farrel%20Arya%20Anindya%20👋&fontSize=38&fontAlignY=36&animation=fadeIn&desc=Muhammad%20Farrel%20Arya%20Anindya&descAlignY=56&descAlign=50&descSize=18" width="100%" alt="Header Banner" />
 
   <a href="https://git.io/typing-svg">
     <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=20&duration=2800&pause=1000&color=38BDF8&center=true&vCenter=true&width=620&lines=Full-Stack+Developer+(Frontend+%26+Backend);UI%2FUX+Design+Enthusiast;Mobile+Developer+(Flutter+%26+Dart);Building+Aesthetic+%26+High-Performance+Solutions" alt="Typing SVG" />
