@@ -10,21 +10,6 @@
 
   <br/><br/>
 
-  <!-- Social & Profile Badges -->
-  <a href="https://github.com/farrelarya221" target="_blank">
-    <img src="https://img.shields.io/badge/GitHub-farrelarya221-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
-  </a>
-  <a href="mailto:faryaanidnya@gmail.com">
-    <img src="https://img.shields.io/badge/Email-faryaanidnya%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
-  </a>
-  <a href="https://www.linkedin.com/in/muhammad-farrel-arya-anindya-646329294" target="_blank">
-    <img src="https://img.shields.io/badge/LinkedIn-Farrel%20Arya-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
-  </a>
-  <a href="https://instagram.com/farrel_arya04" target="_blank">
-    <img src="https://img.shields.io/badge/Instagram-@farrel__arya04-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
-  </a>
-</div>
-
 <br/>
 
 ---
