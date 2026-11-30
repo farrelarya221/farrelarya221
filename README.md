@@ -10,6 +10,21 @@
 
   <br/><br/>
 
+  <!-- Social & Profile Badges -->
+  <a href="https://github.com/farrelarya221" target="_blank">
+    <img src="https://img.shields.io/badge/GitHub-farrelarya221-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
+  </a>
+  <a href="mailto:faryaanidnya@gmail.com">
+    <img src="https://img.shields.io/badge/Email-faryaanidnya%40gmail.com-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" />
+  </a>
+  <a href="https://www.linkedin.com/in/muhammad-farrel-arya-anindya-646329294" target="_blank">
+    <img src="https://img.shields.io/badge/LinkedIn-Farrel%20Arya-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" />
+  </a>
+  <a href="https://instagram.com/farrel_arya04" target="_blank">
+    <img src="https://img.shields.io/badge/Instagram-@farrel__arya04-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" />
+  </a>
+</div>
+
 <br/>
 
 ---
@@ -91,7 +106,9 @@ motto: "Designing with empathy, engineering with precision."
 <img src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white" alt="GitHub" />
 <img src="https://img.shields.io/badge/Vercel-000000?style=for-the-badge&logo=vercel&logoColor=white" alt="Vercel" />
 <img src="https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visualstudiocode&logoColor=white" alt="VS Code" />
-
+<img src="https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman&logoColor=white" alt="Postman" />
+<img src="https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white" alt="Docker" />
+<img src="https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black" alt="Linux" />
 
 </div>
 
@@ -110,6 +127,17 @@ motto: "Designing with empathy, engineering with precision."
 | 🗑️ **TrashQuest Mobile** | Aplikasi mobile pengelolaan dan pemantauan sampah berbasis gamifikasi/misi interaktif untuk meningkatkan kepedulian lingkungan. | `Flutter` `Dart` `Supabase` `UI/UX` | [**Lihat Kode ↗**](https://github.com/farrelarya221/Trashquest_mobile) |
 | 🏍️ **Rizky Motor** | Sistem web monitoring operasional bengkel motor terintegrasi untuk pencatatan servis, inventaris, dan alur kerja harian. | `PHP` `MySQL` `Web System` | [**Lihat Kode ↗**](https://github.com/farrelarya221/rizky_motor) |
 | 🏥 **RBPL SIMRS** | Proyek kolaboratif Sistem Informasi Manajemen Rumah Sakit berbasis web untuk mengelola administrasi medis dan pelayanan rumah sakit. | `Full-Stack Web` `Team Project` `Database` | [**Lihat Kode ↗**](https://github.com/rbpl-simrs/rbpl-simrs) |
+
+<br/>
+
+---
+
+### 🏆 Sertifikasi
+
+| Sertifikat | Penerbit | Tanggal | Tautan |
+| :--- | :--- | :---: | :---: |
+| 🎓 **Gemini Academy for Higher Education and Certification** | Paideia | 14 Juli 2026 | [**Lihat Sertifikat ↗**](https://drive.google.com/file/d/1OgIOVtEwZXSi2pP9025pem8sR0c1yFyp/view?usp=sharing) |
+| 💻 **Micro Skill Digital Talent Scholarship 2025** | Komdigi | 16 September 2025 | [**Lihat Sertifikat ↗**](https://drive.google.com/file/d/11hoBskgI2Jh0PSmaSnKFvhG_xNNJfN9G/view?usp=sharing) |
 
 <br/>
 
