@@ -126,6 +126,7 @@ motto: "Designing with empathy, engineering with precision."
 | :--- | :--- | :---: | :---: |
 | 🎓 **Gemini Academy for Higher Education and Certification** | Paideia | 14 Juli 2026 | [**Lihat Sertifikat ↗**](https://drive.google.com/file/d/1OgIOVtEwZXSi2pP9025pem8sR0c1yFyp/view?usp=sharing) |
 | 💻 **Micro Skill Digital Talent Scholarship 2025** | Komdigi | 16 September 2025 | [**Lihat Sertifikat ↗**](https://drive.google.com/file/d/11hoBskgI2Jh0PSmaSnKFvhG_xNNJfN9G/view?usp=sharing) |
+| 💻 **Road to Risk and Governance 2026** | Komdigi | 18 Mei 2026 | [**Lihat Sertifikat ↗**](https://drive.google.com/file/d/1hngxx5HBPtYfjO_jPUb1H6pAofbM0uwq/view?usp=drive_link) |
 
 <br/>
 
