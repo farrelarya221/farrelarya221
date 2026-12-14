@@ -29,20 +29,6 @@
 
 ---
 
-### 👨‍💻 Tentang Saya
-
-```yaml
-full_name: Muhammad Farrel Arya Anindya
-preferred_name: Farrel
-focus:
-  - Frontend Development (React, Next.js, TypeScript)
-  - Full-Stack & Backend Development
-  - UI/UX Design
-role: Frontend & Full-Stack Developer | UI/UX Designer
-location: Indonesia 🇮🇩
-email: faryaanidnya@gmail.com
-motto: "Designing with empathy, engineering with precision."
-```
 
 - 💻 **Frontend & Mobile:** Membangun aplikasi web interaktif dan responsif menggunakan **React, Next.js, TypeScript, Tailwind CSS**, serta aplikasi mobile dengan **Flutter & Dart**.
 - 🎨 **UI/UX Design:** Fokus merancang *user experience* yang intuitif, rapi, dan sistem desain modern yang *scalable*.
