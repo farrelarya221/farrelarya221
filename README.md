@@ -33,7 +33,7 @@
 - 💻 **Frontend & Mobile:** Membangun aplikasi web interaktif dan responsif menggunakan **React, Next.js, TypeScript, Tailwind CSS**, serta aplikasi mobile dengan **Flutter & Dart**.
 - 🎨 **UI/UX Design:** Fokus merancang *user experience* yang intuitif, rapi, dan sistem desain modern yang *scalable*.
 - ⚙️ **Backend & Database:** Mengembangkan RESTful API dan integrasi database menggunakan **Supabase, Node.js, PHP/Laravel, Golang, Python**, serta **PostgreSQL & MySQL**.
-- 🚀 **Portofolio Aktif:** Membangun aplikasi web produktivitas & visualisasi data (*TerraPulse 3D*, *PulseMarket*, *SkripsiFlow*, *LamarFlow*, *ATSCraft*) serta proyek aplikasi mobile & sistem informasi (*TrashQuest*, *Rizky Motor*, *RBPL SIMRS*).
+- 🚀 **Portofolio Aktif:** Membangun aplikasi web produktivitas, visualisasi data, & streaming (*GasNonton*, *TerraPulse 3D*, *PulseMarket*, *SkripsiFlow*, *LamarFlow*, *ATSCraft*) serta proyek aplikasi mobile & sistem informasi (*TrashQuest*, *Rizky Motor*, *RBPL SIMRS*).
 - 💬 **Tanya saya tentang:** Next.js, React, TypeScript, Frontend Architecture, UI/UX, Flutter, Supabase, PHP, Golang, Python, dan Database.
 - ⚡ **Fun Fact:** Selalu menyeimbangkan estetika tampilan (UI) dengan performa kode di balik layar (Logic & Architecture)!
 
@@ -94,6 +94,7 @@
 
 | Proyek | Deskripsi | Stack Utama | Tautan |
 | :--- | :--- | :--- | :---: |
+| 🎬 **GasNonton** | Aplikasi web agregator streaming ringan untuk Film, Film Indo, Drakor, Drachin, Thailand, Series, dan Anime dengan *auto-fallback* server, *Mode Hemat*, *smooth scroll* Lenis, serta sinkronisasi Favorit & Riwayat lintas perangkat. | `Full-Stack Web` `Tailwind CSS` `Lenis` `REST API` | [**Live Demo ↗**](https://gas-nonton.vercel.app) |
 | 🌍 **TerraPulse 3D** | Visualisasi bola bumi 3D interaktif berbasis WebGL menampilkan data gempa bumi *real-time* (USGS & BMKG) dan posisi satelit ISS secara langsung. | `Next.js` `Three.js` `WebGL` `REST API` | [**Live Demo ↗**](https://terrapulse-three.vercel.app) |
 | 📈 **PulseMarket** | Terminal pasar kripto *real-time* menggunakan Binance WebSocket publik, grafik *candlestick* TradingView, *live order book*, dan *paper trading* dengan PnL langsung. | `Next.js` `WebSocket` `lightweight-charts` `Zustand` | [**Live Demo ↗**](https://pulsemarket-two.vercel.app) |
 | 🎓 **SkripsiFlow** | *Workspace* produktivitas akademik 3-in-1: Formatter naskah `.docx` (4-4-3-3 & 9 aturan format), Generator 20 tema Slides `.pptx`, dan Simulator sidang dengan kamera lokal. | `Next.js` `TypeScript` `Mammoth` `docx` `PptxGenJS` | [**Live Demo ↗**](https://skripsi-flow-psi.vercel.app) |
